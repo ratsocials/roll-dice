@@ -1,0 +1,17 @@
+using System;
+Console.WriteLine("Press any key to roll the die...");
+Random numgen = new Random();
+
+int roll = 0;
+int attempts = 0;
+
+while (roll != 6)
+{
+    
+    Console.ReadKey(true); //needed to put readkey above the roll to interrupt loop until user gets a 6
+    roll = numgen.Next(1, 7);
+    attempts++;
+    Console.WriteLine($"You rolled a {roll}");
+}
+
+Console.WriteLine($"You rolled a 6 after {attempts} attempts.");
